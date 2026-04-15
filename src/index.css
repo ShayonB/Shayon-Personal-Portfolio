@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-text-primary font-sans antialiased;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  ::selection {
+    background: #E03A3E33;
+    color: #FFD200;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1f1f1f;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E03A3E;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-text-muted hover:text-text-primary transition-colors duration-200 text-sm font-medium tracking-wide;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 bg-accent-red text-white rounded-md font-medium text-sm
+           hover:bg-[#c02d30] active:scale-95 transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 border border-border text-text-primary rounded-md font-medium text-sm
+           hover:border-accent-red hover:text-accent-red active:scale-95 transition-all duration-200;
+  }
+
+  .tag {
+    @apply inline-block px-2.5 py-0.5 text-xs rounded-full border border-border text-text-muted font-mono;
+  }
+
+  .tag-red {
+    @apply tag border-accent-red/30 text-accent-red bg-accent-red/5;
+  }
+
+  .tag-gold {
+    @apply tag border-accent-gold/30 text-accent-gold bg-accent-gold/5;
+  }
+
+  .section-heading {
+    @apply font-heading text-3xl md:text-4xl font-bold text-text-primary;
+  }
+
+  .card {
+    @apply bg-card border border-border rounded-xl p-6 hover:border-accent-red/30 transition-all duration-300;
+  }
+}
